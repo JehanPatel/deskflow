@@ -1,0 +1,32 @@
+# Build outputs (.NET)
+sidecar/bin/
+sidecar/obj/
+sidecar/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Studio (Milestone 5)
+studio/node_modules/
+studio/dist/
+
+# Secrets & local environment
+.env
+.env.*
+*.local
+
+# Local ad-hoc recorded workflows (keep demo fixture)
+workflows/*
+!workflows/demo/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
