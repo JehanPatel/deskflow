@@ -1,4 +1,4 @@
-# DeskFlow
+# DeskFlow (In Progress)
 
 Open-source, local-first **Hybrid Windows Desktop + Web Automation Engine & Auto-Documentation Studio**.
 
